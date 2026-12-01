@@ -5,6 +5,28 @@
 > *Building practical software, exploring cloud technologies, and continuously improving one project at a time.*
 
 ---
+<p>
+
+<a href="mailto:bprincebprince9@gmail.com">
+
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+
+</a>
+
+<a href="https://www.linkedin.com/in/prince-b-ba0604349">
+
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+
+</a>
+
+<a href="https://github.com/Prince-09062006">
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+
+</a>
+
+</p>
+
 
 # About Me
 
@@ -19,6 +41,12 @@ I believe every project is an opportunity to improve my technical knowledge, ana
 - Always curious to learn something new
 
 ---
+<h2 align="center">GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Prince-09062006&theme=transparent&hide_border=true" 
+       alt="GitHub Contribution Streak"/>
+</p>
 
 # Current life 
 I am attending an internship program at spotnack for frountend web development , and building small project ideas and while learning contents of various felds
@@ -176,32 +204,6 @@ Technologies explored:
 ---
 
 
-# Connect With Me
-
-<p>
-
-<a href="mailto:bprincebprince9@gmail.com">
-
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-
-</a>
-
-<a href="https://www.linkedin.com/in/prince-b-ba0604349">
-
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-
-</a>
-
-<a href="https://github.com/Prince-09062006">
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-
-</a>
-
-</p>
-
----
-
 # Tech Philosophy
 
 > **"Fix your PC when it is broken.  
@@ -220,12 +222,6 @@ Technologies explored:
 
 ---
 
-<h2 align="center">GitHub Statistics</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Prince-09062006&theme=transparent&hide_border=true" 
-       alt="GitHub Contribution Streak"/>
-</p>
 
 ---
 ### Thanks for visiting my profile!
