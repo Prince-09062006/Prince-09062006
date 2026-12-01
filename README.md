@@ -152,6 +152,9 @@ Technologies explored:
 
 # Certifications
 
+[![Credly](https://img.shields.io/badge/Credly-View%20All%20My%20Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/prince-b-6715cec8b)
+
+
 ## Google Cloud
 
 - App Engine: 3 Ways Skill Badge
