@@ -222,10 +222,7 @@ Technologies explored:
 
 ---
 
-
----
 ### Thanks for visiting my profile!
 
-*"Learning never exhausts the mind."*
-
+---
 </div>
