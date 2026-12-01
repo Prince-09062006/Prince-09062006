@@ -220,23 +220,11 @@ Technologies explored:
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prince-09062006&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true" 
-       alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prince-09062006&layout=compact&langs_count=8&theme=transparent&hide_border=true" 
-       alt="Most Used Languages" height="180"/>
-</p>
+<h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Prince-09062006&theme=transparent&hide_border=true" 
        alt="GitHub Contribution Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prince-09062006&theme=github-compact&hide_border=true&area=true" 
-       alt="GitHub Contribution Graph" width="95%"/>
 </p>
 
 ---
