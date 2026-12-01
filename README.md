@@ -155,33 +155,10 @@ Technologies explored:
 [![Credly](https://img.shields.io/badge/Credly-View%20All%20My%20Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/prince-b.67b5ce8b)
 
 
-## Google Cloud
-
-- App Engine: 3 Ways Skill Badge
-
----
-
-## IBM
-
-- Cyber Security Analyst
-- Cybersecurity Tools & Cyberattacks Fundamentals
-- Web Development Fundamentals
-
----
-
-## MongoDB
-
-- Building AI Agents
-- MongoDB Basics
-- Building RAG Applications
-- MongoDB Vector Search
-- AI & Innovation Strategy
-
----
-
-## Celonis
-
-- Academic Process Mining Fundamentals
+- Google Cloud
+- IBM
+- MongoDB
+- Celonis
 
 ---
 
