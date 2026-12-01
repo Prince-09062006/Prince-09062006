@@ -16,8 +16,6 @@ I believe every project is an opportunity to improve my technical knowledge, ana
 
 - B.Sc. Information Technology
 - Frontend Developer
-- Currently learning Cloud & Cyber Security
-- Passionate about Open Source
 - Always curious to learn something new
 
 ---
@@ -99,8 +97,6 @@ A smart city solution designed to simplify access to essential city services thr
 
 <img src="https://skillicons.dev/icons?i=mysql" />
 
-<img src="https://skillicons.dev/icons?i=mongodb" />
-
 </p>
 
 - Oracle Database
@@ -125,24 +121,6 @@ A smart city solution designed to simplify access to essential city services thr
 
 </p>
 
-### Other Tools
-
-- Microsoft Office
-- Google Cloud Console
-- GitHub Desktop
-
----
-
-# Operating Systems
-
-- Windows 11
-- Windows 10
-- Windows 7
-- Ubuntu Linux
-- Kali Linux
-- Linux Mint
-
----
 
 # Experience & Internship
 
